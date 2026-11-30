@@ -78,6 +78,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const languageLabel = document.getElementById('language-label');
   let documentLanguageRefresh = null;
   const translations = {
+    '.diploma-nav-link': ['Degree'],
     '.topbar-location > span': ['Malang, East Java, Indonesia'],
     '.status': ['Open for Work'],
     '.hero-actions a:first-child span': ['Download CV'],
